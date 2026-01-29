@@ -1,0 +1,132 @@
+.main-container {
+    gap: 12px;
+}
+
+.search-input {
+    max-width: 200px;
+}
+
+.cards-wrapper {
+    margin-top: 16px;
+    width: 100%;
+}
+
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.modal-content {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    min-width: 400px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.modal-title {
+    margin-bottom: 20px;
+}
+
+.modal-title-delete {
+    margin-bottom: 20px;
+    color: #dc3545;
+}
+
+.modal-title-add {
+    margin-bottom: 20px;
+    color: #28a745;
+}
+
+.user-cards-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.user-card {
+    width: 200px;
+    border-radius: 15px;
+    border: 2px solid #333;
+}
+
+.user-card-body {
+    padding: 20px;
+}
+
+.user-info-box {
+    width: 80px;
+    height: 80px;
+    border: 3px solid #333;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 15px;
+}
+
+.user-info-content {
+    width: 100%;
+    padding: 5px;
+    word-wrap: break-word;
+    overflow: hidden;
+    text-align: center;
+}
+
+.user-icon {
+    font-size: 24px;
+}
+
+.user-details {
+    font-size: 9px;
+    margin-top: 5px;
+    line-height: 1.2;
+}
+
+.action-buttons-container {
+    display: flex;
+    gap: 8px;
+    margin-top: auto;
+}
+
+.action-button {
+    width: 35px;
+    height: 35px;
+    border: 2px solid #333;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    background-color: white;
+}
+
+.action-button:hover {
+    background-color: #f0f0f0;
+}
+
+.action-icon {
+    font-size: 16px;
+}
+
+.icon-labels {
+    font-size: 11px;
+    margin-top: 10px;
+    text-align: center;
+}
+
+.delete-info-box {
+    padding: 15px;
+    background-color: #f8f9fa;
+    border-radius: 5px;
+    border: 1px solid #dee2e6;
+}
